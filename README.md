@@ -4,7 +4,7 @@
 > Plus an attempt to learn more about standalone C# and game engines.
 
 # Duck Engine
-An easy to use multiplayer game engine using luau for scripting. Built with .NET with an editor to build your game in.
+An easy to use multiplayer game engine using luau for scripting. Built with .NET and including an editor to build your game in.
 
 Currently I have planned to use TinyFFR as a backend for the input & rendering logic, although I aim to design these systems to be very modular so the backends may be swapped out when needed.
 
