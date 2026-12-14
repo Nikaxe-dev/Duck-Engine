@@ -1,4 +1,5 @@
 using System.Reflection;
+using Duck.Core.Libraries;
 using Duck.Core.Output;
 
 namespace Duck.Core;
@@ -22,6 +23,8 @@ public static class Engine
 
     internal static void InitializeLibraries(string[] programArgs)
     {
+        OS.UseArgs(programArgs);
+        
         LOGGER.IMPORTANT("Initialized Engine Libraries");
     }
 }
