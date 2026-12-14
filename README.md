@@ -1,7 +1,7 @@
 > Beware! Unfinished project!
 > This is still very much in the early stages, there is no guarantee of how long I will keep this project up.
 > This is a hobby project and only for fun.
-> Plus in an attempt to learn more about standalone C# and game engines.
+> Plus an attempt to learn more about standalone C# and game engines.
 
 # Duck Engine
 An easy to use multiplayer game engine using luau for scripting. Built with .NET with an editor to build your game in.
