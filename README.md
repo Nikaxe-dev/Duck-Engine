@@ -15,14 +15,14 @@ Although with my track record that will likely not go very well.
 This will be updated quite regularly when new features are required and to fit with the scope of the project.
 
 ## Core
-- [ ] Engine Singleton
+- [X] Engine Singleton
 
 ## Core.Libraries
 - [ ] OS Singleton
 - [ ] Filesystem Logic
 
 # Core.Datamodel
-- [ ] Object
+- [X] Object
 - [ ] Resource
 - [ ] Instance
 - [ ] Windows
@@ -35,8 +35,8 @@ This will be updated quite regularly when new features are required and to fit w
 - [ ] Material Registry
 
 # Core.Output
-- [ ] Logger
-- [ ] LoggerFactory
+- [X] Logger
+- [X] LoggerFactory
 
 # Input
 - [ ] Input Backend
