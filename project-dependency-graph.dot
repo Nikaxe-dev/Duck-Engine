@@ -1,0 +1,20 @@
+digraph CSharpDependencies {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=14, splines=sprite, overlap=false, nodesep=0.2, ranksep=0.8];
+  node [shape=box, style=filled, fillcolor=lightblue, fontname="Helvetica", fontsize=11];
+  edge [fontname="Helvetica", fontsize=9];
+
+  "Duck.Backends.TinyFFR" [label="Duck.Backends.TinyFFR\n(net10.0)"];
+  "Duck.Core" [label="Duck.Core\n(net10.0)"];
+  "Duck.Core.Datamodel" [label="Duck.Core.Datamodel\n(net10.0)"];
+  "Duck.Core.Libraries" [label="Duck.Core.Libraries\n(net10.0)"];
+  "Duck.Input" [label="Duck.Input\n(net10.0)"];
+  "Duck.Networking" [label="Duck.Networking\n(net10.0)"];
+  "Duck.Physics" [label="Duck.Physics\n(net10.0)"];
+  "Duck.Rendering" [label="Duck.Rendering\n(net10.0)"];
+  "Duck.Runtime.DedicatedServer" [label="Duck.Runtime.DedicatedServer\n(net10.0)"];
+  "Duck.Runtime.Editor" [label="Duck.Runtime.Editor\n(net10.0)"];
+  "Duck.Runtime.Player" [label="Duck.Runtime.Player\n(net10.0)"];
+
+  // Project reference edges
+  "Duck.Core" -> "Duck.Core.Libraries" [penwidth=1.0];
+}

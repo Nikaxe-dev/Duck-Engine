@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="Duck.Backends.DuckPhysics/Duck.Backends.DuckPhysics.csproj" />
+  <Project Path="Duck.Backends.TinyFFR/Duck.Backends.TinyFFR.csproj" />
+  <Project Path="Duck.Core.Datamodel/Duck.Core.Datamodel.csproj" />
+  <Project Path="Duck.Core.Libraries/Duck.Core.Libraries.csproj" />
+  <Project Path="Duck.Core.Output/Duck.Core.Output.csproj" />
+  <Project Path="Duck.Core/Duck.Core.csproj" />
+  <Project Path="Duck.Input/Duck.Input.csproj" />
+  <Project Path="Duck.Networking/Duck.Networking.csproj" />
+  <Project Path="Duck.Physics/Duck.Physics.csproj" />
+  <Project Path="Duck.Rendering/Duck.Rendering.csproj" />
+  <Project Path="Duck.Runtime.DedicatedServer/Duck.Runtime.DedicatedServer.csproj" />
+  <Project Path="Duck.Runtime.Editor/Duck.Runtime.Editor.csproj" />
+  <Project Path="Duck.Runtime.Player/Duck.Runtime.Player.csproj" />
+</Solution>
